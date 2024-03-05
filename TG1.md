@@ -48,6 +48,7 @@ Um usuário logar em sua conta; Selecionar o tipo de lixo a ser descartado; Apó
 
 - Caso de uso crítico/mais importante do sistema de forma completa:
 
+O caso de uso critico/mais importante se deriva do seguimento "fazer o descarte", assim escolhendo o tipo de lixo eletrônico entre uma lista, depois o tipo da coleta sendo por "delivery" ou ir ao local mais próximo, ao fim verificar seu comprovante, recebido após a retirada, no app para receber os pontos
 
 - Diagrama de caso de uso UML:
 
