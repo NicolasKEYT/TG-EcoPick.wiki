@@ -36,4 +36,7 @@ A eficiência do software e a logística, incentivo e conscientização a ecolog
 
 ***
 
-Modelo de caso de uso:
+- Modelo de caso de uso - 
+
+Casos de uso de negócio por ator: O usuário ao fazer login no aplicativo pode verificar seu saldo de pontos, visualizar o mapa de retirada ou então escolher fazer o descarte, assim escolhendo o tipo de lixo, depois o tipo da coleta, ao fim verificar seu comprovante para receber os pontos
+
