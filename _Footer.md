@@ -1,1 +1,1 @@
-# ## ### # ![rammus__okay__by_ieket_dcde5qi-fullview](https://github.com/NicolasKEYT/TG-EcoPick/assets/142526482/862d068c-5cff-4acc-a2f8-10ea3627cd5b)
+![image](https://github.com/NicolasKEYT/TG-EcoPick/assets/126416974/6d534430-4327-4886-89c5-a2e76bc45c14)
