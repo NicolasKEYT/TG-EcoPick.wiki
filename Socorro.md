@@ -1,5 +1,39 @@
 TG1 - Cenário de negócio, concepção do sistema e modelo de caso de uso
 
-Cenário de negócio / Concepção:
+Erik - Diego - Nicolas - Guilherme
+
+# Aplicativo de Lixo Eletrônico
+
+***
+
+1. O problema ou oportunidade percebida.
+
+O lixo eletrônico tende a ser descartado incorretamente prejudicando o ambiente, sua reciclagem pode ser lucrativa. 
+
+***
+
+2. A razão ou justificativa para esta demanda.
+
+A falta de conscientização sobre o problema que afeta o meio ambiente, além de poucas empresas tirando proveito do ramo que já não tem tanta visibilidade.
+
+***
+
+3. A descrição sucinta do produto de software que será produzido.
+
+Aplicativo de celular que ira identificar sua localização e a localização das áreas de descarte correto mais próximas além de conscientizar sobre o problema e oferecer serviços de coleta no local de residência. Além de um sistema de pontos e parceria com empresas de fabricação de hardware para incentivar o descarte correto.
+
+***
+
+4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto.
+
+Todos aqueles que possuem equipamentos eletrônicos a serem descartados.
+
+***
+
+5. Identifique os principais critérios de qualidade para o produto.
+
+A eficiência do software e a logística, incentivo e conscientização a ecologia, acessibilidade no manuseio do aplicativo.
+
+***
 
 Modelo de caso de uso:
