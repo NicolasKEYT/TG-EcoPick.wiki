@@ -52,3 +52,6 @@ O caso de uso critico/mais importante se deriva do seguimento "fazer o descarte"
 
 - Diagrama de caso de uso UML:
 
+![Captura de Tela 2024-03-11 às 17 02 18](https://github.com/NicolasKEYT/TG-EcoPick/assets/130717670/0f9756b4-f8df-45eb-acf9-224970d378f9)
+
+
