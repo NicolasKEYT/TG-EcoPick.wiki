@@ -5,7 +5,8 @@ Erik - Diego - Nicolas - Guilherme
 
 Este modelo de domínio foi feito com base no Caso de uso crítico/mais importante do sistema de forma completa
 
--Wireframe de baixa fidelidade
+
+-Wireframe de baixa fidelidade:
 
 ![image](https://github.com/NicolasKEYT/TG-EcoPick/assets/124603581/347676b9-208c-44e7-9f5e-501bf98bf2bd)
 ![image](https://github.com/NicolasKEYT/TG-EcoPick/assets/124603581/5cdf85a3-b5c2-4b22-ae5c-743f2ab01cff)
