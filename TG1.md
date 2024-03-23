@@ -36,22 +36,53 @@ A eficiência do software e a logística, incentivo e conscientização a ecolog
 
 ***
 
-* Modelo de caso de uso: 
+**Modelos de caso de uso**
 
-- Casos de uso de negócio por ator: 
+**Casos de uso de negócio por ator:** 
 
-O usuário ao fazer login no aplicativo pode verificar seu saldo de pontos, visualizar o mapa de retirada ou então escolher fazer o descarte, assim escolhendo o tipo de lixo, depois o tipo da coleta, ao fim verificar seu comprovante para receber os pontos.
+**Usuário**
+* Realizar login no aplicativo
+* Verificar saldo de pontos
+* Visualizar mapa de retirada
+* Escolher fazer descarte 
+* Escolher tipo de lixo
+* Escolher tipo de coleta
+* Realizar descarte
+* Verificar comprovante
 
-- Casos de uso de forma resumida: 
+**Casos de uso de forma resumida:** 
 
-Um usuário logar em sua conta; Selecionar o tipo de lixo a ser descartado; Após selecionar o lixo a ser descartado escolher entre a retirada no local predefinido ou em seu domicílio; Verificar seu comprovante após o descarte a fim de receber seus pontos promocionais; O usuário pode também verificar apenas o mapa ou seu saldo de pontos.
+* **Realizar login no aplicativo:** O usuário deve inserir seus dados (e-mail/cpf + senha) para realizar login no aplicativo;
+* **Verificar saldo de pontos:** O usuário clica em visualizar saldo. O sistema exibe as últimas movimentações realizadas e o saldo atual. O cliente verifica o saldo de pontos;
+* **Visualizar mapa de retirada:** O usuário seleciona a opção de visualizar mapa de retirada. O sistema, com base na localização atual do usuário, exibe o mapa e os pontos mais próximos. O cliente visualiza o mapa de retirada;
+* **Escolher fazer descarte:** O usuário opta por realizar o descarte, selecionando tal opção. O sistema apresenta um informativo sobre o descarte. O usuário prossegue com a operação;
+* **Escolher tipo de lixo:** O usuário deve escolher o tipo de lixo a ser descartado. O sistema apresenta os tipos de lixo possíveis e um breve resumo sobre cada um. O usuário seleciona o tipo de lixo que irá descartar;
+* **Escolher tipo de coleta:** O usuário deve escolher o tipo de coleta a ser realizada. O sistema apresenta os tipos de coleta disponíveis. O usuário seleciona o tipo de coleta desejada;
+* **Verificar comprovante:** O usuário deseja obter um comprovante do descarte realizado. Ele seleciona a opção corresponde no aplicativo. O sistema apresenta o comprovante. O usuário pode salvar como documento ou imagem. O usuário encerra a sessão.
 
 - Caso de uso crítico/mais importante do sistema de forma completa:
 
-O caso de uso critico/mais importante se deriva do seguimento "fazer o descarte", assim escolhendo o tipo de lixo eletrônico entre uma lista, depois o tipo da coleta sendo por "delivery" ou ir ao local mais próximo, ao fim verificar seu comprovante, recebido após a retirada, no app para receber os pontos
+**Caso de Uso - Escolher fazer descarte**
 
-- Diagrama de caso de uso UML:
+**Ator:** Usuário
+**Objetivo:** O usuário opta por fazer o descarte do lixo
+**Pré-condições:** O usuário deve estar logado no aplicativo
 
-![Captura de Tela 2024-03-11 às 17 02 18](https://github.com/NicolasKEYT/TG-EcoPick/assets/130717670/0f9756b4-f8df-45eb-acf9-224970d378f9)
+**Fluxo Principal**
+1. O usuário seleciona a opção de realizar descarte no aplicativo.
+2. O sistema exibe um informativo sobre o descarte, com os procedimentos a serem realizados.
+3. O usuário lê o informativo e confirma que deseja prosseguir com o descarte.
+4. O sistema confirma a operação e prossegue para os passos finais.
+
+**Pós-condição:** O sistema é atualizado para que o usuário possa informar as especificações do lixo e realizar o descarte.
+
+**Fluxo Alternativo**
+
+3.1. O usuário decide não prosseguir com o descarte após leitura dos procedimentos e informativo. A operação é cancelada e o sistema retorna para a tela de início. 
+
+**Diagrama de caso de uso UML:**
+
+![UseCaseDiagram1](https://github.com/NicolasKEYT/TG-EcoPick/assets/130717670/2f6bc5fc-7ba6-4452-8384-0937694f5066)
+
 
 
