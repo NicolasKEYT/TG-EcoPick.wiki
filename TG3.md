@@ -13,15 +13,15 @@
 
 ### Não funcionais: 
 
-* usabilidade: o sistema deve permitir fácil distinção dos tipos de lixo, exibindo cores diferentes para cada um deles 
+* Usabilidade: o sistema deve permitir fácil distinção dos tipos de lixo, exibindo cores diferentes para cada um deles 
 
-* desempenho: o sistema deve processar os pontos de maneira rápida
+* Desempenho: o sistema deve processar os pontos de maneira rápida
 
-* confiabilidade: o sistema deve garantir que o tipo de lixo selecionado tenha correspondência correta para o local de descarte compatível 
+* Confiabilidade: o sistema deve garantir que o tipo de lixo selecionado tenha correspondência correta para o local de descarte compatível 
 
-* desempenho: o sistema deve ter rápida resposta para cada tipo de seleção feita pelo usuário 
+* Desempenho: o sistema deve ter rápida resposta para cada tipo de seleção feita pelo usuário 
 
-* interface: o sistema deve apresentar uma interface acessível
+* Interface: o sistema deve apresentar uma interface acessível
 
 
 ## Especificação de requisitos
