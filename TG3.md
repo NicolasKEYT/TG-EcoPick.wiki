@@ -1,9 +1,9 @@
 # Especificação Suplementar
 
-Versão
-Data
-Descrição
-Autor
+Versão - Minuta da concepção
+Data - 
+Descrição - Primeira minuta. A ser refinada, principalmente durante a elaboração.
+Autor - Erik Gonçalves Estevão
 
 
 ## Introdução
