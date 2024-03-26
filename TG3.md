@@ -1,8 +1,11 @@
 # Especificação Suplementar
 
 Versão - Minuta da concepção
-Data - 
+
+Data - 22/03/2024
+
 Descrição - Primeira minuta. A ser refinada, principalmente durante a elaboração.
+
 Autor - Erik Gonçalves Estevão
 
 
