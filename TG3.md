@@ -5,8 +5,14 @@
 ## Levantamento de requisitos
 
 * Sistema deve permitir que o usuário visualize seu saldo de pontos 
+
+
 * Sistema deve permitir que o usuário visualize o mapa de descarte 
+
+
 * Usuário deve poder escolher o tipo de lixo 
+
+
 * Usuário deve poder alterar o ponto de coleta 
 * Sistema deve permitir que o usuário obtenha um comprovante do descarte realizado 
 * Usabilidade: o sistema deve permitir fácil distinção dos tipos de lixo, exibindo cores diferentes para cada um deles 
