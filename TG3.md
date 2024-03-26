@@ -7,8 +7,8 @@
 
 * Sistema deve permitir que o usuário visualize seu saldo de pontos 
 * Sistema deve permitir que o usuário visualize o mapa de descarte 
-* Sistema deve possibilitar ao usuário a escolha do tipo de lixo 
-* Sistema deve possibilitar que o usuário altere o ponto de coleta 
+* Usuário deve poder escolher o tipo de lixo 
+* Usuário deve poder alterar o ponto de coleta 
 * Sistema deve permitir que o usuário obtenha um comprovante do descarte realizado 
 
 ### Não funcionais: 
