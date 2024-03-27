@@ -2,7 +2,7 @@
 
 
 
-## Levantamento de requisitos
+### Funcionais:
 
 * Sistema deve permitir que o usuário visualize seu saldo de pontos 
 
@@ -21,9 +21,9 @@
 * Desempenho: o sistema deve ter rápida resposta para cada tipo de seleção feita pelo usuário 
 * Interface: o sistema deve apresentar uma interface acessível
 
-## Especificação de requisitos
 
-Não funcionais: 
+
+### Não funcionais: 
 
 Usabilidade: A velocidade de transição e compreensão entre as delas após selecionar as opções deve ser algo facilitado ao usuário, partindo da experiência que ele deve estar entendendo o que é direcionado a ele, mantendo-o interessado em descartar seu produto. 
 
