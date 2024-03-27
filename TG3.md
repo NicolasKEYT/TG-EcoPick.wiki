@@ -38,3 +38,13 @@ Cada interação do usuário deve ter uma resposta rápida sem nenhuma demora pa
 **Interface:** o sistema deve apresentar uma interface acessível;
 Acessibilidade do sistema de interface se daria por opção para daltônicos, representação por símbolos para auxiliar os analfabetos e assistente de voz para os surdos. Com cores, textos e imagens claros de ler e interpretar.
 
+
+## Regra de Negócio: 
+
+![image](https://github.com/NicolasKEYT/TG-EcoPick/assets/142526482/72e49e02-016a-4867-912a-8a30621ecbec)
+
+
+
+
+
+
